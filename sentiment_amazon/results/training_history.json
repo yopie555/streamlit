@@ -1,0 +1,55 @@
+{
+  "train_loss": [
+    1.0226,
+    0.8408,
+    0.7127,
+    0.6156,
+    0.5388,
+    0.4639
+  ],
+  "train_acc": [
+    0.5556,
+    0.6972,
+    0.7527,
+    0.786,
+    0.8159,
+    0.8347
+  ],
+  "val_loss": [
+    0.8966,
+    0.7603,
+    0.782,
+    0.75,
+    0.7017,
+    0.7333
+  ],
+  "val_acc": [
+    0.6888,
+    0.7672,
+    0.8192,
+    0.7434,
+    0.8007,
+    0.8014
+  ],
+  "model_type": "gru",
+  "epochs_trained": 6,
+  "best_epoch": 3,
+  "best_val_acc": 0.8192,
+  "vocab_size": 20465,
+  "n_parameters": 4461187,
+  "config": {
+    "embed_dim": 128,
+    "hidden_dim": 256,
+    "n_layers": 2,
+    "dropout": 0.3,
+    "max_seq_length": 200,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "sample_size": 50000
+  },
+  "training_time_seconds": 263.67,
+  "test_accuracy": 0.8215,
+  "test_loss": 0.7662,
+  "macro_f1": 0.6459,
+  "weighted_f1": 0.8372
+}
